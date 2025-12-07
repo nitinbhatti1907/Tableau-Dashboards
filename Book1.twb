@@ -1,0 +1,555 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0912.2314                               -->
+<workbook original-version='18.1' source-build='2025.2.3 (20252.25.0912.2314)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='tn_min_all_time' inline='true' name='federated.0210yaa159fxe21gz5j920nprpe3' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tn_min_all_time' name='textscan.0ej8ocq0xu5zli1e8dyzo0u1i1p0'>
+            <connection class='textscan' directory='C:/Users/nitin/Desktop/Data North/Task 1 - Climate Dashboard/Dataset/Coldest Day' filename='tn_min_all_time.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0ej8ocq0xu5zli1e8dyzo0u1i1p0' name='tn_min_all_time.csv' table='[tn_min_all_time#csv]' type='table'>
+          <columns character-set='windows-1252' header='yes' locale='en_IN' separator=','>
+            <column datatype='date' name='Date' ordinal='0' />
+            <column datatype='real' name='lon' ordinal='1' />
+            <column datatype='real' name='Coldest Day (°C)' ordinal='2' />
+            <column datatype='string' name='Location' ordinal='3' />
+            <column datatype='integer' name='Year' ordinal='4' />
+            <column datatype='string' name='Period Type' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[tn_min_all_time.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;windows-1252&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[tn_min_all_time.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>lon</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[lon]</local-name>
+            <parent-name>[tn_min_all_time.csv]</parent-name>
+            <remote-alias>lon</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Coldest Day (°C)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Coldest Day (°C)]</local-name>
+            <parent-name>[tn_min_all_time.csv]</parent-name>
+            <remote-alias>Coldest Day (°C)</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Location</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Location]</local-name>
+            <parent-name>[tn_min_all_time.csv]</parent-name>
+            <remote-alias>Location</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[tn_min_all_time.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Period Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Period Type]</local-name>
+            <parent-name>[tn_min_all_time.csv]</parent-name>
+            <remote-alias>Period Type</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Location]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='tn_min_all_time.csv' datatype='table' name='[__tableau_internal_object_id__].[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]' role='measure' type='quantitative' />
+      <column aggregation='Avg' caption='Lon' datatype='real' name='[lon]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column-instance column='[Location]' derivation='None' name='[none:Location:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/nitin/AppData/Local/Temp/TableauTemp/#TableauTemp_0yp1b8816pyn7w173tsu40hsgn04.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='10/27/2025 02:56:47 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>0</ordinal>
+              <family>tn_min_all_time.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>151</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>lon</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[lon]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>lon</remote-alias>
+              <ordinal>1</ordinal>
+              <family>tn_min_all_time.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Coldest Day (°C)</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Coldest Day (°C)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Coldest Day (°C)</remote-alias>
+              <ordinal>2</ordinal>
+              <family>tn_min_all_time.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>126</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Location</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Location]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Location</remote-alias>
+              <ordinal>3</ordinal>
+              <family>tn_min_all_time.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Year</remote-alias>
+              <ordinal>4</ordinal>
+              <family>tn_min_all_time.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>151</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Period Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Period Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Period Type</remote-alias>
+              <ordinal>5</ordinal>
+              <family>tn_min_all_time.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Location:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Central (Downtown)&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;West-Central&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;West&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;East-Central&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;East&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='tn_min_all_time.csv' id='tn_min_all_time.csv_BB78D731990145D0B521872C2DD99125'>
+            <properties context=''>
+              <relation connection='textscan.0ej8ocq0xu5zli1e8dyzo0u1i1p0' name='tn_min_all_time.csv' table='[tn_min_all_time#csv]' type='table'>
+                <columns character-set='windows-1252' header='yes' locale='en_IN' separator=','>
+                  <column datatype='date' name='Date' ordinal='0' />
+                  <column datatype='real' name='lon' ordinal='1' />
+                  <column datatype='real' name='Coldest Day (°C)' ordinal='2' />
+                  <column datatype='string' name='Location' ordinal='3' />
+                  <column datatype='integer' name='Year' ordinal='4' />
+                  <column datatype='string' name='Period Type' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Coldest Day'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='20'>Coldest Day</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='tn_min_all_time' name='federated.0210yaa159fxe21gz5j920nprpe3' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0210yaa159fxe21gz5j920nprpe3'>
+            <column datatype='real' name='[Coldest Day (°C)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Location]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Period Type]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[Coldest Day (°C)]' derivation='Avg' name='[avg:Coldest Day (°C):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Location]' derivation='None' name='[none:Location:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Period Type]' derivation='None' name='[none:Period Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0210yaa159fxe21gz5j920nprpe3].[none:Location:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Central (Downtown)&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;East&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;East-Central&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;West&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;West-Central&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0210yaa159fxe21gz5j920nprpe3].[none:Location:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0210yaa159fxe21gz5j920nprpe3].[none:Period Type:nk]' />
+              <lod column='[federated.0210yaa159fxe21gz5j920nprpe3].[none:Period Type:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0210yaa159fxe21gz5j920nprpe3].[avg:Coldest Day (°C):qk]</rows>
+        <cols>[federated.0210yaa159fxe21gz5j920nprpe3].[none:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{5924FCD0-E5BD-460D-9061-EFE529A0AD90}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' maximized='true' name='Coldest Day'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0210yaa159fxe21gz5j920nprpe3].[none:Period Type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0210yaa159fxe21gz5j920nprpe3].[none:Period Type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{CD63815B-25C3-4FB4-8B14-36569105404F}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Coldest Day' width='192'>
+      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
+      RK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
