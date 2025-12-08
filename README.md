@@ -110,6 +110,6 @@ If you plan to share or reuse this work, consider adding a suitable license (e.g
 
 ## 👤 Author
 
-**Nitin Pravinbhai Bhatti**  
+**Nitin Bhatti**  
 Tableau Public profile & climate visualization work:  
 https://public.tableau.com/app/profile/nitin.pravinbhai.bhatti
